@@ -23,6 +23,9 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+           
+      - name: Extract Android Project
+        run: unzip -o GameBoost.zip -d .
 
       - name: Build Debug APK
         run: gradle -p GameBoost assembleDebug
